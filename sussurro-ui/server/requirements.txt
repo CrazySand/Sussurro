@@ -1,0 +1,6 @@
+# Python Version 3.12.6
+tortoise-orm==0.25.1
+pyjwt==2.10.1
+argon2-cffi==25.1.0
+fastapi==0.122.0
+uvicorn==0.38.0
